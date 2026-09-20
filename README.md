@@ -79,3 +79,58 @@ Set a Static IP Address
 Deployed Server via Bastion
 
 Installed Roles and Features for Future Labs
+
+Start up lab and connect via bastion
+<img width="1917" height="954" alt="Screenshot 2026-08-27 100707" src="https://github.com/user-attachments/assets/b0834bd6-4567-404c-9746-d5b476a9a0b1" />
+<img width="1915" height="954" alt="Screenshot 2026-08-27 100933" src="https://github.com/user-attachments/assets/e162c347-acbf-4d4a-8c9b-36f05b7d838d" />
+
+
+Search server manager & open
+<img width="1917" height="955" alt="Screenshot 2026-08-27 101052" src="https://github.com/user-attachments/assets/65016754-e86d-4b11-8cf8-ade47486a707" />
+<img width="1916" height="953" alt="Screenshot 2026-08-27 101039" src="https://github.com/user-attachments/assets/3938d30c-a114-4260-b1cc-2eebcbb7ba38" />
+
+
+Click AD DS (Active Directory Domain Services) the click "more" near the top right of the screen
+Click "Promote this server to a domain controller"
+<img width="1918" height="951" alt="Screenshot 2026-08-27 101316" src="https://github.com/user-attachments/assets/df6645d6-9230-4a47-a1d5-5310165df21d" />
+<img width="1673" height="781" alt="Screenshot 2026-08-27 101334" src="https://github.com/user-attachments/assets/769d3750-9c7e-4fa1-af6e-c2a9b5e4e9d0" />
+
+
+Click add a new forest
+Give the root domain a name
+<img width="1914" height="775" alt="Screenshot 2026-08-27 101758" src="https://github.com/user-attachments/assets/fac3f78f-26ef-4174-bd77-80ba2cd688d1" />
+
+Set DSRM Password
+(Screenshot9)<img width="1866" height="872" alt="Screenshot 2026-08-27 101857" src="https://github.com/user-attachments/assets/41b7a1c1-e72b-4fa9-993f-86d7271f15b6" />
+
+
+Click next until Prerequisites Check then click install
+
+After Installation is complete close server and reopen it
+
+When server is reopened, search active directory users and computers
+(Screenshot10)<img width="1896" height="952" alt="Screenshot 2026-08-27 102543" src="https://github.com/user-attachments/assets/1802b949-a1a8-4d4b-89de-264d4fff4ece" />
+
+
+Click the forest dropdown (ex: lab.local) and see the OUs (Organizational Units)
+(Screenshot11)<img width="1881" height="904" alt="Screenshot 2026-08-27 102948" src="https://github.com/user-attachments/assets/1fc4b4b8-8d16-449c-a2b0-ae00d30af160" />
+
+
+Right Click the forest, click new, click Organizational Units, name it "Branch 1" and click ok
+(Screenshot12)<img width="1850" height="815" alt="Screenshot 2026-08-27 103117" src="https://github.com/user-attachments/assets/4b645b62-fed1-49cc-b301-fa2c356b3b41" />
+<img width="1893" height="936" alt="Screenshot 2026-08-27 103559" src="https://github.com/user-attachments/assets/3d97b0ad-fdfc-43c3-a0d0-b3bdb44798ac" />
+
+
+Right click the new OU, click new, click Organizational Units, name it "Users" and click ok
+Right click the new OU, click new, click Organizational Units, name it "Computers" and click ok
+Right click the new OU, click new, click Organizational Units, name it "Groups" and click ok
+(Screenshot13)
+<img width="1867" height="888" alt="Screenshot 2026-08-27 103815" src="https://github.com/user-attachments/assets/623d844d-6456-4a8b-b1f8-8233d184e3a7" />
+
+Right click the new User OU, click new, click User, type first name & last name, user logon name is "firstname.lastname"
+Add password and click finish
+<img width="1435" height="859" alt="Screenshot 2026-08-27 110838" src="https://github.com/user-attachments/assets/92aefc1a-6b4b-4e93-a8c1-0d937cb915cb" />
+<img width="1400" height="890" alt="Screenshot 2026-08-27 110844" src="https://github.com/user-attachments/assets/d718ead0-9331-4fa3-a38c-899eb8e89a8e" />
+<img width="1368" height="777" alt="Screenshot 2026-08-27 110907" src="https://github.com/user-attachments/assets/3f0434b4-457a-4096-b2b8-b7ad5dcbedff" />
+
+
